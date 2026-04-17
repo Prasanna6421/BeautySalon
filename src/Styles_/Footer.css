@@ -1,0 +1,132 @@
+.footer {
+    background: linear-gradient(135deg, #1f2937 0%, #111827 100%);
+    color: #9ca3af;
+    padding: 3rem 0 2rem;
+}
+
+@media (min-width: 768px) {
+    .footer {
+        padding: 4rem 0 2rem;
+    }
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 1rem;
+}
+
+@media (min-width: 768px) {
+    .footer-container {
+        padding: 0 1.5rem;
+    }
+}
+
+@media (min-width: 1200px) {
+    .footer-container {
+        padding: 0 2rem;
+    }
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2rem;
+}
+
+@media (min-width: 768px) {
+    .footer-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 1.5rem;
+    }
+}
+
+@media (min-width: 992px) {
+    .footer-grid {
+        gap: 2rem;
+    }
+}
+
+.footer-brand {
+    text-align: center;
+}
+
+@media (min-width: 768px) {
+    .footer-brand {
+        text-align: left;
+    }
+}
+
+.footer-logo {
+    font-weight: 700;
+    margin-bottom: 1rem;
+    background: linear-gradient(to right, #f59e0b, #b45309);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    font-size: clamp(1.5rem, 5vw, 1.8rem);
+}
+
+.footer-description {
+    color: #9ca3af;
+    font-size: 0.875rem;
+    font-weight: 500;
+    line-height: 1.6;
+    max-width: 300px;
+    margin: 0 auto;
+}
+
+@media (min-width: 768px) {
+    .footer-description {
+        margin: 0;
+    }
+}
+
+.footer-heading {
+    font-weight: 700;
+    color: #f59e0b;
+    margin-bottom: 1rem;
+    font-size: 1.1rem;
+    text-align: center;
+}
+
+@media (min-width: 768px) {
+    .footer-heading {
+        text-align: left;
+    }
+}
+
+.footer-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    text-align: center;
+}
+
+@media (min-width: 768px) {
+    .footer-list {
+        text-align: left;
+    }
+}
+
+.footer-list-item {
+    margin-bottom: 0.5rem;
+    font-size: 0.875rem;
+}
+
+.footer-list-item strong {
+    color: #d1d5db;
+}
+
+.footer-link {
+    color: #f59e0b;
+    text-decoration: none;
+    font-size: 0.875rem;
+    transition: color 0.3s ease;
+    display: inline-block;
+    margin-bottom: 0.5rem;
+}
+
+.footer-link:hover {
+    color: #b45309;
+}   

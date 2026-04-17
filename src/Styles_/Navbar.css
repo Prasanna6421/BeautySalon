@@ -1,0 +1,194 @@
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+
+.navbar{
+  width:100%;
+  background:#ffffff;
+  box-shadow:0 2px 12px rgba(0,0,0,0.08);
+  position:fixed;
+  top:0;
+  left:0;
+  z-index:1000;
+}
+
+
+.nav-container{
+  width:100%;
+  padding:0 24px;
+  height:72px;
+
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+}
+
+
+.logo{
+  color:#ec4899;
+  font-size:2rem;
+  font-weight:700;
+  line-height:1;
+}
+
+
+.nav-menu{
+  display:flex;
+  align-items:center;
+  gap:34px;
+}
+
+.nav-menu a{
+  text-decoration:none;
+  color:#374151;
+  font-weight:600;
+  font-size:1rem;
+
+  display:flex;
+  align-items:center;
+  gap:7px;
+
+  transition:0.3s ease;
+}
+
+.nav-menu a:hover{
+  color:#ec4899;
+}
+
+
+.book-btn{
+  background:#ec4899;
+  color:#fff;
+  border:none;
+  border-radius:8px;
+  padding:12px 22px;
+  cursor:pointer;
+
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:8px;
+
+  font-weight:600;
+  transition:0.3s ease;
+}
+
+.book-btn:hover{
+  background:#db2777;
+}
+
+.desktop-btn{
+  display:flex;
+}
+
+.mobile-btn{
+  display:none;
+}
+
+.menu-icon{
+  display:none;
+  font-size:30px;
+  color:#374151;
+  cursor:pointer;
+  line-height:1;
+}
+
+@media screen and (max-width:991px){
+
+  .nav-container{
+    height:68px;
+    padding:0 18px;
+  }
+
+  .logo{
+    font-size:1.75rem;
+  }
+
+  .menu-icon{
+    display:block;
+  }
+
+  .desktop-btn{
+    display:none;
+  }
+
+  .mobile-btn{
+    display:flex;
+    width:calc(100% - 40px);
+    margin:15px 20px;
+  }
+
+  .nav-menu{
+    position:absolute;
+    top:100%;
+    left:-100%;
+    width:100%;
+    background:#fff;
+
+    flex-direction:column;
+    align-items:flex-start;
+    gap:0;
+
+    transition:0.3s ease;
+    box-shadow:0 10px 20px rgba(0,0,0,0.08);
+  }
+
+  .nav-menu.active{
+    left:0;
+  }
+
+  .nav-menu a{
+    width:100%;
+    padding:16px 22px;
+    border-bottom:1px solid #f3f4f6;
+  }
+}
+
+@media screen and (max-width:576px){
+
+  .nav-container{
+    height:64px;
+    padding:0 14px;
+  }
+
+  .logo{
+    font-size:1.55rem;
+  }
+
+  .menu-icon{
+    font-size:28px;
+  }
+
+  .book-btn{
+    padding:11px 18px;
+    font-size:0.9rem;
+  }
+}
+
+
+@media screen and (min-width:992px){
+
+  .desktop-btn{
+    display:flex;
+  }
+
+  .mobile-btn{
+    display:none;
+  }
+
+  .menu-icon{
+    display:none;
+  }
+
+  .nav-menu{
+    position:static;
+    width:auto;
+    background:transparent;
+    box-shadow:none;
+    flex-direction:row;
+  }
+}
