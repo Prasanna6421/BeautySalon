@@ -1,12 +1,6 @@
 import { useState } from "react";
 import { Link, useNavigate, useLocation } from "react-router-dom";
-import {
-  FiMenu,
-  FiX,
-  FiHome,
-  FiUser,
-  FiCalendar,
-} from "react-icons/fi";
+import { FiMenu, FiX, FiHome, FiUser, FiCalendar } from "react-icons/fi";
 import { GiScissors } from "react-icons/gi";
 import "../Styles_/Navbar.css";
 
@@ -17,20 +11,24 @@ function Navbar() {
 
   const closeMenu = () => setOpen(false);
 
-  // 🔥 FIX: smooth scroll handler (without changing UI)
   const scrollToSection = (id) => {
     closeMenu();
 
     if (location.pathname !== "/") {
       navigate("/");
+
       setTimeout(() => {
-        document.getElementById(id)?.scrollIntoView({
+        const section = document.getElementById(id);
+        section?.scrollIntoView({
           behavior: "smooth",
+          block: "start",
         });
-      }, 100);
+      }, 200);
     } else {
-      document.getElementById(id)?.scrollIntoView({
+      const section = document.getElementById(id);
+      section?.scrollIntoView({
         behavior: "smooth",
+        block: "start",
       });
     }
   };
@@ -42,27 +40,28 @@ function Navbar() {
   return (
     <nav className="navbar">
       <div className="nav-container">
-
-        {/* Logo (UNCHANGED STYLE) */}
-        <Link to="/" className="logo" onClick={closeMenu}>
+        <Link
+          to="/"
+          className="logo"
+          onClick={(e) => {
+            e.preventDefault();
+            scrollToSection("home");
+          }}
+        >
           BeautySalon
         </Link>
 
-        {/* Menu */}
         <div className={`nav-menu ${open ? "active" : ""}`}>
-
-          {/* HOME → scroll banner */}
-          <Link
-            to="/"
+          <a
+            href="#home"
             onClick={(e) => {
               e.preventDefault();
               scrollToSection("home");
             }}
           >
             <FiHome /> Home
-          </Link>
+          </a>
 
-          {/* ABOUT */}
           <a
             href="#about"
             onClick={(e) => {
@@ -73,7 +72,6 @@ function Navbar() {
             <FiUser /> About
           </a>
 
-          {/* SERVICES */}
           <a
             href="#services"
             onClick={(e) => {
@@ -84,31 +82,18 @@ function Navbar() {
             <GiScissors /> Services
           </a>
 
-          {/* BOOK NOW (mobile) */}
-          <button
-            className="book-btn mobile-btn"
-            onClick={goBooking}
-          >
+          <button className="book-btn mobile-btn" onClick={goBooking}>
             <FiCalendar /> Book Now
           </button>
         </div>
 
-        {/* Desktop Book Now (UNCHANGED STYLE) */}
-        <button
-          className="book-btn desktop-btn"
-          onClick={goBooking}
-        >
+        <button className="book-btn desktop-btn" onClick={goBooking}>
           <FiCalendar /> Book Now
         </button>
 
-        {/* Burger */}
-        <div
-          className="menu-icon"
-          onClick={() => setOpen(!open)}
-        >
+        <div className="menu-icon" onClick={() => setOpen(!open)}>
           {open ? <FiX /> : <FiMenu />}
         </div>
-
       </div>
     </nav>
   );
