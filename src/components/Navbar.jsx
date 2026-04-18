@@ -19,16 +19,18 @@ function Navbar() {
 
       setTimeout(() => {
         const section = document.getElementById(id);
+
         section?.scrollIntoView({
           behavior: "smooth",
-          block: "start",
+          block: "start"
         });
       }, 200);
     } else {
       const section = document.getElementById(id);
+
       section?.scrollIntoView({
         behavior: "smooth",
-        block: "start",
+        block: "start"
       });
     }
   };
@@ -82,16 +84,25 @@ function Navbar() {
             <GiScissors /> Services
           </a>
 
-          <button className="book-btn mobile-btn" onClick={goBooking}>
+          <button
+            className="book-btn mobile-btn"
+            onClick={goBooking}
+          >
             <FiCalendar /> Book Now
           </button>
         </div>
 
-        <button className="book-btn desktop-btn" onClick={goBooking}>
+        <button
+          className="book-btn desktop-btn"
+          onClick={goBooking}
+        >
           <FiCalendar /> Book Now
         </button>
 
-        <div className="menu-icon" onClick={() => setOpen(!open)}>
+        <div
+          className="menu-icon"
+          onClick={() => setOpen(!open)}
+        >
           {open ? <FiX /> : <FiMenu />}
         </div>
       </div>

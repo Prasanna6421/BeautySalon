@@ -18,10 +18,10 @@ const Banner = () => {
           </h1>
 
           <p className="banner-subtitle">
-            Experience Beauty <br />Redefined
+            Experience Beauty <br />
+            Redefined
           </p>
 
-          {/* Scroll to CONTACT */}
           <Link
             to="contact"
             smooth={true}

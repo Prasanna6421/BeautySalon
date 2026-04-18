@@ -24,7 +24,6 @@
     }
 }
 
-/* HEADER */
 .services-header {
     text-align: center;
     margin-bottom: 2rem;
@@ -79,7 +78,6 @@
     }
 }
 
-/* CARD */
 .service-card {
     width: 100%;
     background: white;
@@ -97,7 +95,6 @@
     box-shadow: 0 20px 30px rgba(0,0,0,0.12);
 }
 
-/* IMAGE */
 .service-image-wrapper {
     position: relative;
     height: 260px;
@@ -116,7 +113,6 @@
     transform: scale(1.06);
 }
 
-/* ICON */
 .service-icon-badge {
     position: absolute;
     top: 1rem;
@@ -127,7 +123,6 @@
     border-radius: 50%;
 }
 
-/* PRICE */
 .service-price-badge {
     position: absolute;
     left: 0;
@@ -147,7 +142,6 @@
     font-weight: 600;
 }
 
-/* CONTENT */
 .service-content {
     padding: 1.25rem;
     flex: 1;
@@ -159,7 +153,6 @@
     }
 }
 
-/* TAGS */
 .service-tags {
     display: flex;
     flex-wrap: wrap;
@@ -177,7 +170,6 @@
     white-space: nowrap;
 }
 
-/* TITLE */
 .service-title-text {
     font-weight: 700;
     font-family: 'Dancing Script', cursive;
@@ -186,14 +178,12 @@
     margin-bottom: 0.5rem;
 }
 
-/* DESCRIPTION */
 .service-description {
     color: #a16207;
     font-size: 0.9rem;
     line-height: 1.6;
 }
 
-/* BUTTON */
 .services-button-wrapper {
     text-align: center;
     margin-top: 2.5rem;

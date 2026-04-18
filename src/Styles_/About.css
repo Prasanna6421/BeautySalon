@@ -28,7 +28,6 @@
     }
 }
 
-/* COLUMN ALWAYS */
 .about-content-wrapper {
     display: flex;
     flex-direction: column;
@@ -36,7 +35,6 @@
     align-items: center;
 }
 
-/* IMAGE SECTION */
 .about-image-wrapper {
     width: 100%;
     display: flex;
@@ -77,7 +75,6 @@
     display: block;
 }
 
-/* CONTENT SECTION */
 .about-content {
     width: 100%;
     max-width: 900px;

@@ -35,14 +35,14 @@ const Contact = () => {
       "Body Treatment",
       "Others",
     ],
-    []
+    [],
   );
 
   const toggleServices = useCallback((service) => {
     setSelectedServices((prev) =>
       prev.includes(service)
         ? prev.filter((item) => item !== service)
-        : [...prev, service]
+        : [...prev, service],
     );
   }, []);
 
@@ -100,15 +100,7 @@ const Contact = () => {
         setIsSubmitting(false);
       }, 1000);
     },
-    [
-      Validateform,
-      navigate,
-      name,
-      phone,
-      selectedServices,
-      date,
-      time,
-    ]
+    [Validateform, navigate, name, phone, selectedServices, date, time],
   );
 
   return (
@@ -132,9 +124,7 @@ const Contact = () => {
                   placeholder="Your Full Name"
                   value={name}
                   onChange={(e) => setName(e.target.value)}
-                  className={`form-input ${
-                    errors.name ? "input-error" : ""
-                  }`}
+                  className={`form-input ${errors.name ? "input-error" : ""}`}
                 />
               </div>
 
@@ -154,13 +144,9 @@ const Contact = () => {
                   placeholder="Enter your mobile number"
                   value={phone}
                   onChange={(e) =>
-                    setPhone(
-                      e.target.value.replace(/\D/g, "").slice(0, 10)
-                    )
+                    setPhone(e.target.value.replace(/\D/g, "").slice(0, 10))
                   }
-                  className={`form-input ${
-                    errors.phone ? "input-error" : ""
-                  }`}
+                  className={`form-input ${errors.phone ? "input-error" : ""}`}
                 />
               </div>
 
@@ -195,9 +181,7 @@ const Contact = () => {
                   key={service}
                   onClick={() => toggleServices(service)}
                   className={`service-card ${
-                    selectedServices.includes(service)
-                      ? "service-selected"
-                      : ""
+                    selectedServices.includes(service) ? "service-selected" : ""
                   }`}
                 >
                   <FiCheck className="service-check" />
@@ -220,9 +204,7 @@ const Contact = () => {
                   type="date"
                   value={date}
                   onChange={(e) => setDate(e.target.value)}
-                  className={`form-input ${
-                    errors.date ? "input-error" : ""
-                  }`}
+                  className={`form-input ${errors.date ? "input-error" : ""}`}
                 />
               </div>
 
@@ -238,9 +220,7 @@ const Contact = () => {
                   type="time"
                   value={time}
                   onChange={(e) => setTime(e.target.value)}
-                  className={`form-input ${
-                    errors.time ? "input-error" : ""
-                  }`}
+                  className={`form-input ${errors.time ? "input-error" : ""}`}
                 />
               </div>
 
@@ -251,11 +231,7 @@ const Contact = () => {
           </div>
 
           {/* Button */}
-          <button
-            type="submit"
-            disabled={isSubmitting}
-            className="submit-btn"
-          >
+          <button type="submit" disabled={isSubmitting} className="submit-btn">
             {isSubmitting
               ? "Scheduling your appointment..."
               : "Confirm Booking"}
